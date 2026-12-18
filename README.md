@@ -15,8 +15,8 @@ gives you exactly the file you started with.
 
 - **Translation:** put a language between name and ending and the file comes out translated:
   `letter.en.docx`, `deck.fr.pptx`, `budget.de.xlsx`, `notes.it.txt`. Word, PowerPoint and Excel files
-  keep their layout. It mixes with converting: `letter.en.pdf` is the English PDF, `talk.en.srt` English
-  subtitles for a recording, `menu.en.txt` the English text of a photographed menu. Translated on your Mac
+  keep their layout. It mixes with converting: `letter.en.pdf` is the English PDF, `talk.fr.srt` French
+  subtitles for an English recording, `menu.en.txt` the English text of a photographed menu. Translated on your Mac
   by Apple's Translation, in the languages it knows; a language macOS hasn't loaded yet is downloaded
   once, after you click Download. Translation needs macOS 26.
 - **Folders:** rename a folder to `Scans.pdf` and its pictures and PDFs become one PDF, in Finder's order.
