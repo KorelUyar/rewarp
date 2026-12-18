@@ -1,0 +1,5 @@
+NSDesktopFolderUsageDescription = "Rewarp notices when you rename a file here and converts it.";
+NSDownloadsFolderUsageDescription = "Rewarp notices when you rename a file here and converts it.";
+NSDocumentsFolderUsageDescription = "Rewarp notices when you rename a file here and converts it.";
+NSRemovableVolumesUsageDescription = "Rewarp notices when you rename a file here and converts it.";
+NSNetworkVolumesUsageDescription = "Rewarp notices when you rename a file here and converts it.";

@@ -1,0 +1,7 @@
+.build
+.build-*
+dist
+.DS_Store
+Vendor
+CLAUDE.local.md
+scripts/sign.local

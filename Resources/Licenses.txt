@@ -1,0 +1,13 @@
+Rewarp uses open source software and fonts. Thank you.
+
+LAME 4.1, the MP3 encoder (https://lame.sourceforge.io), GNU Library General Public License 2 or later.
+Rewarp runs it unchanged as a separate program: Rewarp.app/Contents/Helpers/lame.
+Its source: https://downloads.sourceforge.net/project/lame/lame/4.1/lame-4.1.tar.gz
+You may replace it with your own build and sign the app again.
+
+libwebp 1.6.0, for writing WebP (https://chromium.googlesource.com/webm/libwebp), BSD 3-Clause.
+
+Carlito and Caladea, fonts with the widths of Calibri and Cambria, used in PDFs made from Word files on a Mac without
+those two (https://github.com/googlefonts/carlito, https://github.com/huertatipografica/Caladea), SIL Open Font License 1.1.
+
+The sample photo in the first start is by davide ragusa on Unsplash (https://unsplash.com/photos/QbDkhVZ80To), Unsplash License.

@@ -1,0 +1,5 @@
+NSDesktopFolderUsageDescription = "Rewarp bemerkt, wenn du hier eine Datei umbenennst, und wandelt sie um.";
+NSDownloadsFolderUsageDescription = "Rewarp bemerkt, wenn du hier eine Datei umbenennst, und wandelt sie um.";
+NSDocumentsFolderUsageDescription = "Rewarp bemerkt, wenn du hier eine Datei umbenennst, und wandelt sie um.";
+NSRemovableVolumesUsageDescription = "Rewarp bemerkt, wenn du hier eine Datei umbenennst, und wandelt sie um.";
+NSNetworkVolumesUsageDescription = "Rewarp bemerkt, wenn du hier eine Datei umbenennst, und wandelt sie um.";
